@@ -184,7 +184,7 @@ services:
     max-size: 50m
 
  pandorabox-anubis:
-  image: ghcr.io/techarohq/anubis:v1.28.2
+  image: ghcr.io/techarohq/anubis:v1.29.0
   networks:
    - terminator
    - default
